@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg"
+    tools:context=".MainActivity">
+
+    <!-- App Logo - Centered at the top with margin -->
+    <ImageView
+        android:id="@+id/ivAppLogo"
+        android:layout_width="260dp"
+        android:layout_height="260dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:contentDescription="App Logo"
+        android:elevation="4dp"
+        android:src="@drawable/add_plants" />
+
+    <!-- App Name - Below the logo -->
+    <TextView
+        android:id="@+id/tvAppName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/ivAppLogo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="0dp"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.08"
+        android:text="WELLNESS JOURNEY"
+        android:textColor="@color/primary_dark"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <!-- Tagline - Below the app name -->
+    <TextView
+        android:id="@+id/tvTagline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvAppName"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        android:fontFamily="sans-serif-light"
+        android:text="Your path to better health"
+        android:textColor="@color/secondary_text"
+        android:textSize="18sp" />
+
+    <!-- Selection prompt - Above the buttons -->
+    <TextView
+        android:id="@+id/tvSelectOption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/login"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="30dp"
+        android:fontFamily="sans-serif"
+        android:text="Select your role to continue"
+        android:textColor="@color/secondary_text"
+        android:textSize="18sp" />
+
+    <!-- Admin Button - First button above user button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/login"
+        android:layout_width="220dp"
+        android:layout_height="60dp"
+        android:layout_above="@+id/loginuser"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@color/black"
+        android:elevation="6dp"
+        android:letterSpacing="0.05"
+        android:text="Admin"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:fontFamily="sans-serif-medium"
+        android:padding="12dp" />
+
+    <!-- User Button - Bottom button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/loginuser"
+        android:layout_width="220dp"
+        android:layout_height="60dp"
+        android:layout_above="@+id/tvVersion"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="100dp"
+        android:backgroundTint="@color/primary"
+        android:elevation="6dp"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.05"
+        android:padding="12dp"
+        android:text="User"
+        android:textAllCaps="false"
+        android:textSize="18sp" />
+
+    <!-- Version info - Bottom of the screen -->
+    <TextView
+        android:id="@+id/tvVersion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="24dp"
+        android:fontFamily="sans-serif-light"
+        android:text="v1.0.0"
+        android:textColor="@color/secondary_text"
+        android:textSize="14sp" />
+
+</RelativeLayout>
